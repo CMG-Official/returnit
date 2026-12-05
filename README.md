@@ -12,3 +12,6 @@ A lost & found board for a school or colony. Built for the Junior Track hackatho
 - **Mobile-friendly:** 2-column cards, bottom-sheet forms and a floating Post button.
 
 This repo holds the web page served by GitHub Pages. Posts and chats are stored by a small API hosted on Vercel.
+
+---
+© 2026 Tejas (CMG). All rights reserved. This code is not licensed for reuse.
